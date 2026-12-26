@@ -52,3 +52,7 @@ body { background-image: repeating-linear-gradient(0deg, transparent 0, transpar
 .home .post-list > li:first-child .post-meta { display: block; margin-top: 1.2rem; }
 .home .post-list > li:first-child h3 { font-size: 1.65rem; }
 
+
+.home .post-list > li, .home .post-list > li:first-child { padding: .8rem 0; margin: 0; border: 0; border-bottom: 1px solid #3b4555; border-radius: 0; background: transparent; }
+.home .post-list > li:first-child:before { content: none; }
+.home .post-list > li:first-child > * { margin-left: 0; margin-right: 0; }
