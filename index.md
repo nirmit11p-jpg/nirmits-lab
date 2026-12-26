@@ -12,3 +12,4 @@ This is a collection of my essays, observations and intellectual explorations.
   Nirmit Prakash
   <p>Freelance Writer, Aspiring Author & Art Aficionado.</p>
 </aside>
+
