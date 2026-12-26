@@ -7,3 +7,4 @@ description: >
 theme: minima
 markdown: kramdown
 permalink: /:title/
+show_excerpts: true
