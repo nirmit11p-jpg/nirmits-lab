@@ -1,0 +1,20 @@
+---
+---
+
+$background-color: #151820;
+$text-color: #e5e8ee;
+$brand-color: #91baff;
+$grey-color: #a8b0bf;
+$grey-color-light: #303743;
+$grey-color-dark: #c7cfdd;
+
+@import "minima";
+
+a:visited { color: #c0a9ef; }
+pre, code { color: #e5e8ee; background-color: #252b36; border-color: #3b4555; }
+.highlight, .highlighter-rouge .highlight { background-color: #252b36; }
+.site-title, .site-title:visited, .site-nav .page-link { color: #e5e8ee; }
+.site-header, .site-footer { border-color: #303743; }
+table tr:nth-child(even) { background-color: #20252e; }
+table th { background-color: #252b36; }
+table td, table th { border-color: #3b4555; }
