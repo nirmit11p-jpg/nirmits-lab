@@ -81,3 +81,5 @@ body { background-image: repeating-linear-gradient(0deg, transparent 0, transpar
 .home .post-list .post-link { font-size: 1.3rem; }
 .home .post-list-heading { margin: 1.25rem 0 .75rem; }
 @media (max-width: 600px) { .home > .author-panel { align-items: flex-start; } .home .author-avatar { width: 64px; height: 64px; flex-basis: 64px; } }
+
+.home > .author-panel, .home .post-list > li, .home .post-list > li:first-child { border-radius: 0; }
