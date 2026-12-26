@@ -42,13 +42,13 @@ a:hover, a:focus { color: #d8c8ff; }
 .home > .page-heading { display: none; }
 
 /* Editorial welcome and featured essay */
-.home > h1#welcome { margin: 0; padding: 2rem 2rem .55rem; border-top: 1px solid #a882ff; background: linear-gradient(125deg, #30293c, #24242e); font-size: clamp(2.6rem, 5vw, 4.2rem); line-height: 1.05; letter-spacing: -.035em; }
-.home > h1#welcome::before { content: "THE SHREY JOURNAL / ESSAYS & IDEAS"; display: block; margin-bottom: 1.3rem; color: #c8b4ff; font: 600 .7rem/1.4 sans-serif; letter-spacing: .16em; }
-.home > h1#welcome + p { margin: 0 0 2.5rem; padding: 0 2rem 2rem; border-bottom: 1px solid #594c72; background: linear-gradient(125deg, #30293c, #24242e); color: #d6d0df; font-size: 1.05rem; }
+.home > h1#welcome { margin: 0; padding: 0 0 .5rem; border: 0; background: none; font-size: clamp(1.8rem, 3vw, 2.2rem); line-height: 1.15; letter-spacing: -.02em; }
+
+.home > h1#welcome + p { margin: 0 0 2.5rem; padding: 0 0 1.25rem; border-bottom: 1px solid #a882ff; background: none; color: #d6d0df; font-size: 1.05rem; }
 body { background-image: repeating-linear-gradient(0deg, transparent 0, transparent 3px, rgba(255, 255, 255, .012) 4px); }
 .home .post-list > li:first-child { overflow: hidden; padding: 0 0 1.5rem; border: 1px solid #594c72; background-color: #292832; }
 .home .post-list > li:first-child:before { content: "FEATURED ESSAY"; display: block; margin: 0 1.4rem; padding: 1.2rem 0 0; color: #cbb4ff; font: 600 .7rem/1.4 sans-serif; letter-spacing: .16em; }
 .home .post-list > li:first-child > * { margin-left: 1.4rem; margin-right: 1.4rem; }
 .home .post-list > li:first-child .post-meta { display: block; margin-top: 1.2rem; }
 .home .post-list > li:first-child h3 { font-size: 1.65rem; }
-@media (max-width: 600px) { .home > h1#welcome { padding: 1.5rem 1.3rem .55rem; } .home > h1#welcome + p { padding: 0 1.3rem 1.5rem; } }
+
