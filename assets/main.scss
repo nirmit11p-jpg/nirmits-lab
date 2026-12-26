@@ -47,8 +47,8 @@ a:hover, a:focus { color: #d8c8ff; }
 .home > h1#welcome + p { margin: 0 0 2.5rem; padding: 0 2rem 2rem; border-bottom: 1px solid #594c72; background: linear-gradient(125deg, #30293c, #24242e); color: #d6d0df; font-size: 1.05rem; }
 body { background-image: repeating-linear-gradient(0deg, transparent 0, transparent 3px, rgba(255, 255, 255, .012) 4px); }
 .home .post-list > li:first-child { overflow: hidden; padding: 0 0 1.5rem; border: 1px solid #594c72; background-color: #292832; }
-.home .post-list > li:first-child::before { content: "FEATURED ESSAY"; display: block; box-sizing: border-box; height: 190px; padding: 1.2rem 1.4rem; color: #eee4ff; font: 600 .7rem/1.4 sans-serif; letter-spacing: .16em; background-image: radial-gradient(circle at 72% 31%, #d4baff 0, #d4baff 10%, transparent 10.5%), linear-gradient(152deg, transparent 55%, #514167 55%, #514167 72%, transparent 72%), linear-gradient(25deg, #221d2e 38%, transparent 38%), linear-gradient(135deg, #746095, #282238); }
+.home .post-list > li:first-child:before { content: "FEATURED ESSAY"; display: block; margin: 0 1.4rem; padding: 1.2rem 0 0; color: #cbb4ff; font: 600 .7rem/1.4 sans-serif; letter-spacing: .16em; }
 .home .post-list > li:first-child > * { margin-left: 1.4rem; margin-right: 1.4rem; }
 .home .post-list > li:first-child .post-meta { display: block; margin-top: 1.2rem; }
 .home .post-list > li:first-child h3 { font-size: 1.65rem; }
-@media (max-width: 600px) { .home > h1#welcome { padding: 1.5rem 1.25rem .55rem; } .home > h1#welcome + p { padding: 0 1.25rem 1.5rem; } .home .post-list > li:first-child::before { height: 150px; } }
+@media (max-width: 600px) { .home > h1#welcome { padding: 1.5rem 1.3rem .55rem; } .home > h1#welcome + p { padding: 0 1.3rem 1.5rem; } }
