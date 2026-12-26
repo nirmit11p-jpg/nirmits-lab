@@ -1,0 +1,9 @@
+title: The Shrey Journal
+author: Shrey
+description: >
+  Essays on medicine, philosophy, literature
+  and the human condition.
+
+theme: minima
+markdown: kramdown
+permalink: /:title/
